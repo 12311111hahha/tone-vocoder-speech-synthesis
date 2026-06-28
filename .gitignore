@@ -1,0 +1,16 @@
+# MATLAB
+*.asv
+*.mex*
+slprj/
+octave-workspace
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*~
+
+# Large / raw data not meant for the repo
+*.mat
+
+# Keep curated assets; ignore stray exports
+*.fig
